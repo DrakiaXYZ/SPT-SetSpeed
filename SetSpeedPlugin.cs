@@ -9,8 +9,8 @@ using UnityEngine;
 
 namespace DrakiaXYZ.SetSpeed
 {
-    [BepInPlugin("xyz.drakia.setspeed", "DrakiaXYZ-SetSpeed", "1.3.0")]
-    [BepInDependency("com.SPT.core", "3.11.0")]
+    [BepInPlugin("xyz.drakia.setspeed", "DrakiaXYZ-SetSpeed", "1.4.0")]
+    [BepInDependency("com.SPT.core", "4.0.0")]
     public class SetSpeedPlugin : BaseUnityPlugin
     {
         Type _MovementStateType;
